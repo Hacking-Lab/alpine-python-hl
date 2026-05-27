@@ -1,20 +1,27 @@
-# Alpine Python Flask
+# Alpine Python
 ## Introduction
-This image is providing an http echo request service. It will store requests in a text file and load requests from there if the user clicks on /debug. Thus, one can observe multiple log entries. 
+Alpine based image to run python code
 
-## Usage
-* xss landing page
-* api request monitoring
+![Screenshot](./img/screenshot-python.png)
 
-## Document Root
+## Pythonh App Document Root
 * `/app/`
 
-## s6 overlay framework
-* version 3
+## Python App
+- `/app/app.py`
 
-## Purpose
-Give cyber security specialists a `landing page` for collecting cookies in a xss scenario. 
+## Docker Hub
+https://hub.docker.com/repository/docker/hackinglab/alpine-nginx-hl
 
-## UUID
-This docker was created for the Hacking-Lab CTF framework. Thus, you will find the UUID files (dynamic flag deployment). Ignore them in your own setup
-
+```bash
+services:
+  alpine-python-hl:
+    build: .
+    image: hackinglab/alpine-python-hl:3.2
+    environment:
+    - AUTHOR=e1
+    - HL_USER_USERNAME=hacker
+    - PYTHONUNBUFFERED=0
+    ports:
+      - 80:80
+```

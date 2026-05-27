@@ -1,0 +1,20 @@
+#!/command/execlineb -P
+fdmove -c 2 1
+
+with-contenv
+
+importas -i USER S6_USER_USERNAME
+importas -i GROUP S6_USER_GROUPNAME
+
+foreground { echo "============= USER and GROUP ===========" }
+foreground { echo "USER=${USER} GROUP=${GROUP}" }
+
+foreground { echo "============= CHOWN /app ===========" }
+foreground { chown -R ${USER}:${GROUP} /app }
+
+cd /app
+
+foreground { echo "============= START app ===========" }
+foreground { echo Starting: /opt/venv/bin/python -u /app/app.py as ${USER}:${GROUP} }
+
+s6-setuidgid ${USER} /opt/venv/bin/python -u /app/app.py

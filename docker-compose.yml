@@ -1,14 +1,12 @@
-version: '3.6'
-
 services:
-  alpine-python-flask-hl:
+  alpine-python-hl:
     build: .
-    image: hackinglab/alpine-python-flask-hl:3.2
+    image: hackinglab/alpine-python-hl:3.2
     environment:
     - AUTHOR=e1
     - HL_USER_USERNAME=hacker
+    - HL_USER_PASSWORD=compass
     - PYTHONUNBUFFERED=0
     ports:
       - 80:80
-
 
