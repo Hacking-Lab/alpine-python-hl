@@ -4,7 +4,7 @@ Alpine based image to run python code
 
 ![Screenshot](./img/screenshot-python.png)
 
-## Pythonh App Document Root
+## Python App Workdir
 * `/app/`
 
 ## Python App
