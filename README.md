@@ -21,6 +21,7 @@ services:
     environment:
     - AUTHOR=e1
     - HL_USER_USERNAME=hacker
+    - HL_USER_PASSWORD=compass
     - PYTHONUNBUFFERED=0
     ports:
       - 80:80
