@@ -11,7 +11,7 @@ Alpine based image to run python code
 - `/app/app.py`
 
 ## Docker Hub
-https://hub.docker.com/repository/docker/hackinglab/alpine-nginx-hl
+https://hub.docker.com/repository/docker/hackinglab/alpine-python-hl
 
 ```bash
 services:
