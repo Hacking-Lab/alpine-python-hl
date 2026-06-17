@@ -9,4 +9,3 @@ services:
     - PYTHONUNBUFFERED=0
     ports:
       - 80:80
-

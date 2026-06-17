@@ -1,4 +1,5 @@
 # Alpine Python
+
 ## Introduction
 Alpine based image to run python code
 
@@ -9,6 +10,7 @@ Alpine based image to run python code
 
 ## Python App
 - `/app/app.py`
+- Serves a small website with Python's standard library HTTP server on port `80`
 
 ## Docker Hub
 https://hub.docker.com/repository/docker/hackinglab/alpine-python-hl
