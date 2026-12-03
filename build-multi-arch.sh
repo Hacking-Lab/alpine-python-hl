@@ -11,6 +11,5 @@ VERSION="$1"
 IMAGE="hackinglab/alpine-python-hl"
 PLATFORMS="linux/arm64,linux/amd64"
 
-docker buildx build --platform "$PLATFORMS" -t "$IMAGE:latest" . --push
-docker buildx build --platform "$PLATFORMS" -t "$IMAGE:$VERSION" . --push
-docker buildx build --platform "$PLATFORMS" -t "$IMAGE:$VERSION.0" . --push
+docker buildx build --pull --no-cache --platform "$PLATFORMS" \
+  -t "$IMAGE:latest" -t "$IMAGE:$VERSION" -t "$IMAGE:$VERSION.0" --push .
